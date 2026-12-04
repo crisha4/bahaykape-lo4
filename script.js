@@ -7,21 +7,25 @@ document.getElementById("orderForm").addEventListener("submit", function (e) {
   var ok = true;
 
   if (name === "") {
-    document.getElementById("nameError").textContent = "Please enter your name.";
+    document.getElementById("nameError").textContent =
+      "Please enter your name.";
     ok = false;
   }
 
   if (mobile.length < 5) {
-    document.getElementById("mobileError").textContent = "Please enter a valid mobile number.";
+    document.getElementById("mobileError").textContent =
+      "Please enter a valid mobile number.";
     ok = false;
   }
 
   if (qty < 0) {
-    document.getElementById("qtyError").textContent = "Quantity must be at least 1.";
+    document.getElementById("qtyError").textContent =
+      "Quantity must be at least 1.";
     ok = false;
   }
 
   if (ok) {
-    document.getElementById("resut").textContent = "Thank you, " + name + "! Your order is received.";
+    document.getElementById("result").textContent =
+      "Thank you, " + name + "! Your order is received.";
   }
 });
